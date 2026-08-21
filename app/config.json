@@ -1,6 +1,9 @@
 {
   "resources": {
     "models": {
+      "dice" : {
+        "path" : "dice_set_by_Jeremy_Eyring/scene.obj"
+      }
     }
   },
   "window": {
